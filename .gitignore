@@ -1,0 +1,80 @@
+# -------------------------
+#  Python related ignores
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.pickle
+*.db
+
+# -------------------------
+#  Virtual Environments
+# -------------------------
+.venv/
+venv/
+env/
+
+# -------------------------
+#  OS files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+#  IDE / Editor files
+# -------------------------
+.vscode/
+.idea/
+*.swp
+
+# -------------------------
+#  Gradio Cache
+# -------------------------
+gradio_cached_examples/
+gradio_cache/
+
+# -------------------------
+#  Model files (large)
+# -------------------------
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+
+# Allow ONLY your required YOLO model if you want:
+# !yolov8n-face.pt  # remove comment if you want it tracked
+
+# -------------------------
+#  InsightFace model cache
+# -------------------------
+~/.insightface/
+
+# -------------------------
+#  Ultralytics cache
+# -------------------------
+~/.cache/ultralytics/
+ultralyticsplus/
+runs/
+
+# -------------------------
+#  Image / Temp Files
+# -------------------------
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# But allow your known faces folder:
+!src/assets/*.jpg
+!src/assets/*.png
+
+# -------------------------
+#  Python Packaging
+# -------------------------
+dist/
+build/
+*.egg-info/
